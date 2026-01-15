@@ -1,0 +1,39 @@
+2025-01-30 10:39:54,603 - INFO - Starting RAG application...
+2025-01-30 10:39:55,304 - INFO - PDF loaded successfully.
+2025-01-30 10:39:55,304 - INFO - Documents split into chunks.
+2025-01-30 10:39:56,529 - INFO - HTTP Request: POST http://127.0.0.1:11434/api/pull "HTTP/1.1 200 OK"
+2025-01-30 10:39:58,032 - INFO - Anonymized telemetry enabled. See                     https://docs.trychroma.com/telemetry for more information.
+2025-01-30 10:40:16,416 - INFO - HTTP Request: POST http://localhost:11434/api/embed "HTTP/1.1 200 OK"
+2025-01-30 10:40:16,452 - INFO - Vector database created.
+2025-01-30 10:40:17,253 - INFO - Retriever created.
+2025-01-30 10:40:17,253 - INFO - Chain created successfully.
+2025-01-30 10:40:17,253 - INFO - User question: How to report BOI?
+2025-01-30 10:40:22,886 - INFO - HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2025-01-30 10:40:34,660 - INFO - Generated queries: ['Here are five different versions of the original question:', '1. What steps can be taken to file a report regarding BOI?', '2. How do I initiate an investigation and report related to BOI?', '3. What is the process for submitting information about BOI to the relevant authorities?', '4. Can you provide guidance on how to make a complaint or report about BOI?', '5. What are the key elements I need to include in my report regarding BOI, such as dates, times, and locations?']
+2025-01-30 10:40:36,711 - INFO - HTTP Request: POST http://localhost:11434/api/embed "HTTP/1.1 200 OK"
+2025-01-30 10:40:36,767 - INFO - HTTP Request: POST http://localhost:11434/api/embed "HTTP/1.1 200 OK"
+2025-01-30 10:40:36,822 - INFO - HTTP Request: POST http://localhost:11434/api/embed "HTTP/1.1 200 OK"
+2025-01-30 10:40:36,883 - INFO - HTTP Request: POST http://localhost:11434/api/embed "HTTP/1.1 200 OK"
+2025-01-30 10:40:36,952 - INFO - HTTP Request: POST http://localhost:11434/api/embed "HTTP/1.1 200 OK"
+2025-01-30 10:40:37,049 - INFO - HTTP Request: POST http://localhost:11434/api/embed "HTTP/1.1 200 OK"
+2025-01-30 10:46:49,003 - INFO - HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2025-01-30 10:47:35,727 - INFO - Answer generated.
+2025-01-30 10:47:35,731 - INFO - RAG application completed.
+2025-01-30 11:29:14,928 - INFO - Starting RAG application...
+2025-01-30 11:29:16,150 - INFO - PDF loaded successfully.
+2025-01-30 11:29:16,150 - INFO - Documents split into chunks.
+2025-01-30 11:29:46,165 - INFO - HTTP Request: POST http://127.0.0.1:11434/api/pull "HTTP/1.1 500 Internal Server Error"
+2025-01-30 11:29:46,166 - ERROR - Error creating vector database: pull model manifest: Get "https://registry.ollama.ai/v2/library/nomic-embed-text/manifests/latest": dial tcp 104.21.75.227:443: connectex: A connection attempt failed because the connected party did not properly respond after a period of time, or established connection failed because connected host has failed to respond.
+Traceback (most recent call last):
+  File "c:\Users\20221306\Downloads\LLM\test copy.py", line 404, in create_vector_db
+    ollama.pull(EMBEDDING_MODEL) # Pull model only when needed
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Python311\Lib\site-packages\ollama\_client.py", line 421, in pull
+    return self._request(
+           ^^^^^^^^^^^^^^
+  File "C:\Python311\Lib\site-packages\ollama\_client.py", line 177, in _request
+    return cls(**self._request_raw(*args, **kwargs).json())
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Python311\Lib\site-packages\ollama\_client.py", line 122, in _request_raw
+    raise ResponseError(e.response.text, e.response.status_code) from None
+ollama._types.ResponseError: pull model manifest: Get "https://registry.ollama.ai/v2/library/nomic-embed-text/manifests/latest": dial tcp 104.21.75.227:443: connectex: A connection attempt failed because the connected party did not properly respond after a period of time, or established connection failed because connected host has failed to respond.

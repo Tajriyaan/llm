@@ -1,0 +1,29 @@
+2025-01-29 17:26:48,031 - INFO - PDF loaded successfully.
+2025-01-29 17:26:48,031 - INFO - Documents split into chunks.
+2025-01-29 17:27:18,046 - INFO - HTTP Request: POST http://127.0.0.1:11434/api/pull "HTTP/1.1 500 Internal Server Error"
+2025-01-30 10:27:16,526 - INFO - PDF loaded successfully.
+2025-01-30 10:27:16,526 - INFO - Documents split into chunks.
+2025-01-30 10:27:19,787 - INFO - HTTP Request: POST http://127.0.0.1:11434/api/pull "HTTP/1.1 500 Internal Server Error"
+2025-01-30 10:28:43,972 - INFO - PDF loaded successfully.
+2025-01-30 10:28:43,972 - INFO - Documents split into chunks.
+2025-01-30 10:28:47,006 - INFO - HTTP Request: POST http://127.0.0.1:11434/api/pull "HTTP/1.1 500 Internal Server Error"
+2025-01-30 10:35:35,427 - INFO - PDF loaded successfully.
+2025-01-30 10:35:35,429 - INFO - Documents split into chunks.
+2025-01-30 10:35:38,441 - INFO - HTTP Request: POST http://127.0.0.1:11434/api/pull "HTTP/1.1 200 OK"
+2025-01-30 10:35:41,104 - INFO - Anonymized telemetry enabled. See                     https://docs.trychroma.com/telemetry for more information.
+2025-01-30 10:35:58,622 - INFO - HTTP Request: POST http://localhost:11434/api/embed "HTTP/1.1 200 OK"
+2025-01-30 10:35:58,644 - INFO - Vector database created.
+2025-01-30 10:35:59,499 - INFO - Retriever created.
+2025-01-30 10:35:59,499 - INFO - Chain created successfully.
+2025-01-30 10:36:09,905 - INFO - HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2025-01-30 10:36:23,937 - INFO - Generated queries: ['Here are five alternative versions of the original question:', '1. What are the steps involved in reporting a Bombing Of an Individual (BOI)?', '2. Can you provide guidance on how to file a complaint or report related to a BOI incident?', '3. What information do I need to gather when reporting a suspected BOI event, and where can I submit it?', '4. How do I initiate an investigation or report a potential BOI threat, and what resources are available for support?', '5. Are there any specific forms or templates that I should use when reporting a BOI incident, and who can I contact for assistance?']
+2025-01-30 10:36:26,028 - INFO - HTTP Request: POST http://localhost:11434/api/embed "HTTP/1.1 200 OK"
+2025-01-30 10:36:26,088 - INFO - HTTP Request: POST http://localhost:11434/api/embed "HTTP/1.1 200 OK"
+2025-01-30 10:36:26,153 - INFO - HTTP Request: POST http://localhost:11434/api/embed "HTTP/1.1 200 OK"
+2025-01-30 10:36:26,234 - INFO - HTTP Request: POST http://localhost:11434/api/embed "HTTP/1.1 200 OK"
+2025-01-30 10:36:26,325 - INFO - HTTP Request: POST http://localhost:11434/api/embed "HTTP/1.1 200 OK"
+2025-01-30 10:36:26,416 - INFO - HTTP Request: POST http://localhost:11434/api/embed "HTTP/1.1 200 OK"
+2025-01-30 10:37:04,104 - INFO - PDF loaded successfully.
+2025-01-30 10:37:04,106 - INFO - Documents split into chunks.
+2025-01-30 10:37:05,898 - INFO - HTTP Request: POST http://127.0.0.1:11434/api/pull "HTTP/1.1 200 OK"
+2025-01-30 10:37:09,175 - INFO - Anonymized telemetry enabled. See                     https://docs.trychroma.com/telemetry for more information.
